@@ -1,0 +1,51 @@
+{
+ "producto": "Radar de Medicamentos · Sinergística · Datos",
+ "ultima_captura": "2026-10-08T15:43:47+00:00",
+ "captura_anterior": null,
+ "ultimo_cambio": null,
+ "tipos": {
+  "entra_control": "Entra a control de precios",
+  "sale_control": "Sale del listado de control",
+  "sube": "Precio máximo sube",
+  "baja": "Precio máximo baja",
+  "otro_dato": "Otro dato del listado cambia",
+  "archivo_nuevo": "SISMED publica un archivo",
+  "archivo_retirado": "SISMED retira un archivo",
+  "archivo_reemplazado": "SISMED reemplaza un archivo",
+  "formato_nuevo": "SISMED publica con un formato nuevo",
+  "circular_nueva": "Circular nueva en el catálogo",
+  "circular_derogada": "Circular pasa a derogada",
+  "documento_nuevo": "PDF de circular nuevo",
+  "documento_cambia": "PDF de circular cambia",
+  "fuente_actualizada": "La fuente se actualizó"
+ },
+ "campos_precio": {
+  "pmv_institucional": "Precio máximo institucional (transacción primaria, secundaria y final)",
+  "pmv_comercial": "Precio máximo comercial (transacción primaria y secundaria)",
+  "pmv_final_comercial": "Precio máximo comercial (transacción final)"
+ },
+ "reserva": "En los conteos, toda cifra entre 1 y 4 se publica como «< 5».",
+ "estado_fuentes": {
+  "circulares": {
+   "consultado": "2026-10-08T15:43:47+00:00",
+   "detalle": "42 circulares",
+   "estado": "ok"
+  },
+  "pmv": {
+   "consultado": "2026-10-08T15:43:47+00:00",
+   "detalle": "38998 filas",
+   "estado": "ok"
+  },
+  "sismed": {
+   "consultado": "2026-10-08T15:43:47+00:00",
+   "detalle": "177 archivos",
+   "estado": "ok"
+  }
+ },
+ "capturas": [],
+ "cambios": [],
+ "enlaces": {
+  "registro": "cambios/registro.csv",
+  "capturas": "cambios/capturas/"
+ }
+}

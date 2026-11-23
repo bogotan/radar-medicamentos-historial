@@ -1,0 +1,22 @@
+{
+ "actualizado_portal": "2026-08-29T03:58:20+00:00",
+ "columnas_portal": [
+  "No",
+  "ID MR",
+  "Mercado Relevante",
+  "CUM",
+  "Medicamento",
+  "Cantidad por unidad de medida",
+  "Unidad de medida",
+  "Precio máximo de venta transacción primaria, secundaria y final Institucional",
+  "Margen para IPS",
+  "Precio máximo de venta transacción primaria y secundaria comercial",
+  "Precio máximo de venta transacción final comercial",
+  "Circular CNPMDM",
+  "Fecha de inicio vigencia precio máximo de venta"
+ ],
+ "dataset": "nauz-qkjw",
+ "filas": 38998,
+ "nombre_portal": "Precio máximo de venta de los medicamentos por presentación comercial",
+ "sha256_normalizado": "ded820622850a0086f3fd447ef66a458ca2726a55f79e208a04dbd25519e0413"
+}

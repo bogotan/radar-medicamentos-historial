@@ -1,0 +1,56 @@
+{
+ "_leame": "Fuentes oficiales y públicas que captura este historial cada semana. Solo datos que el Estado publica sin restricción. Lo lee scripts/capturar.py.",
+ "fuentes": [
+  {
+   "id": "pmv",
+   "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
+   "entidad": "MinSalud · Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos (CNPMDM)",
+   "tipo": "socrata",
+   "dataset": "nauz-qkjw",
+   "portal": "https://www.datos.gov.co/d/nauz-qkjw",
+   "guarda": "La tabla completa, normalizada y ordenada por CUM y mercado relevante (fuentes/pmv/pmv.csv)."
+  },
+  {
+   "id": "consulta_publica",
+   "nombre": "Consulta pública de precios de medicamentos (SISMED)",
+   "entidad": "MinSalud · SISMED",
+   "tipo": "socrata_meta",
+   "dataset": "3he6-m866",
+   "portal": "https://www.datos.gov.co/d/3he6-m866",
+   "guarda": "Fecha de actualización y columnas del conjunto (fuentes/consulta_publica/meta.json). El conjunto no se actualiza desde junio de 2022; si vuelve a cambiar, queda en el registro."
+  },
+  {
+   "id": "sismed",
+   "nombre": "SISMED: Consulta pública de precios de medicamentos en la cadena de comercialización (Circular 2 de 2012)",
+   "entidad": "MinSalud · SISPRO",
+   "tipo": "sispro_catalogo",
+   "portal": "https://web.sispro.gov.co/WebPublico/Consultas/ConsultarCNPMCadenaComercializacionCircu2yPA_028_2_2.aspx",
+   "guarda": "El catálogo de archivos publicados: nombre, tamaño, fecha y periodo (fuentes/sismed/catalogo.csv). Los archivos pesan cientos de megas y no se copian; un archivo nuevo, retirado o reemplazado queda en el registro."
+  },
+  {
+   "id": "circulares",
+   "nombre": "Circulares de la Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos",
+   "entidad": "CNPMDM (compilación del normograma del INVIMA y biblioteca de MinSalud)",
+   "tipo": "circulares",
+   "portal": "https://normograma.invima.gov.co/compilacion/cndic_comision_nacional_precios_medicamentos_dispositivos_medicos.html",
+   "guarda": "El catálogo de circulares (fuentes/circulares/catalogo.csv) y los PDF de las circulares de precios y de reporte vigentes, con su huella SHA-256 (fuentes/circulares/pdf/).",
+   "documentos": [
+    {"numero": 13, "anio": 2022, "archivo": "circular_13_2022.pdf",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/cnpmdm-circular-13-de-2022.pdf"},
+    {"numero": 18, "anio": 2024, "archivo": "circular_18_2024.pdf",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/circular-018-de-2024.pdf"},
+    {"numero": 21, "anio": 2026, "archivo": "circular_21_2026.pdf",
+     "url": "https://www.minsalud.gov.co/Normatividad_Nuevo/Circular%20Externa%20No%20021%20de%202026%20COMISI%C3%93N%20NACIONAL%20DE%20PRECIOS%20DE%20MEDICAMENTOS%20Y%20DISPOSITIVOS%20M%C3%89DICOS.pdf"},
+    {"numero": 22, "anio": 2026, "archivo": "circular_22_2026.pdf",
+     "url": "https://consultorsalud.com/wp-content/uploads/2026/06/022-DE-2026-Por-la-cual-se-incorpora-modifica-y-se-actualiza-el-precio-maximo-de-venta-de-los-medicamentos-sujetos-al-regimen-de-control-directo-de-precios-2.pdf",
+     "sha256": "b030ce4bebbb38ef52b1a36cea35b83f177e9c24faca907f4fbf66e6cf2d55a3",
+     "nota": "Réplica de Consultorsalud: MinSalud no publica este PDF en su biblioteca. Se exige la huella del documento ya revisado."}
+   ]
+  }
+ ],
+ "fuera": [
+  "Nada de los productos con clave del Radar (Oportunidades, Ventana de entrada, patentes) ni de sus insumos (SIC, Orange Book, Google Patents, protección de datos del INVIMA).",
+  "Ningún microdato: SISMED se sigue por su catálogo; los precios máximos y la consulta pública son tablas agregadas que publica el Estado.",
+  "Ningún cálculo propio del Radar: solo lo que publica cada entidad, tal como lo publica (normalizado para que las diferencias se lean)."
+ ]
+}
