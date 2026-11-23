@@ -1,0 +1,104 @@
+[
+ {
+  "circular": "Circular 22 de 2026",
+  "tabla": "articulo_1",
+  "filas_extraidas": 37,
+  "mercados_sin_submercado": 33,
+  "filas_de_submercado": 4,
+  "filas_sin_precio": 0,
+  "declarado": {
+   "mercados_relevantes": 33,
+   "submercados": 4
+  },
+  "fuente_declaracion": "33 mercados relevantes y 4 submercados, listados en el Artículo 1",
+  "cuadra": true,
+  "motivo": "Cuadra: mercados sin submercado y filas de submercado iguales a lo declarado, todas con precio.",
+  "archivo": "circular_22_2026.pdf",
+  "sha256_pdf": "b030ce4bebbb38ef52b1a36cea35b83f177e9c24faca907f4fbf66e6cf2d55a3",
+  "publicada": "circulares/circular_22_2026/articulo_1.csv"
+ },
+ {
+  "circular": "Circular 22 de 2026",
+  "tabla": "articulo_2",
+  "filas_extraidas": 43,
+  "mercados_sin_submercado": 15,
+  "filas_de_submercado": 28,
+  "filas_sin_precio": 0,
+  "declarado": {
+   "mercados_relevantes": 22,
+   "submercados": 10
+  },
+  "fuente_declaracion": "22 mercados relevantes y 10 submercados, listados en el Artículo 2",
+  "cuadra": false,
+  "motivo": "No cuadra: se extrajeron 15 mercados y 28 filas de submercado (0 sin precio); el documento declara 22 y 10.",
+  "archivo": "circular_22_2026.pdf",
+  "sha256_pdf": "b030ce4bebbb38ef52b1a36cea35b83f177e9c24faca907f4fbf66e6cf2d55a3",
+  "publicada": null
+ },
+ {
+  "circular": "Circular 22 de 2026",
+  "tabla": "articulo_3",
+  "filas_extraidas": 626,
+  "mercados_sin_submercado": 481,
+  "filas_de_submercado": 145,
+  "filas_sin_precio": 8,
+  "declarado": null,
+  "fuente_declaracion": null,
+  "cuadra": false,
+  "motivo": "El documento no declara cuántos mercados o submercados lista este artículo: no hay contra qué cuadrar.",
+  "archivo": "circular_22_2026.pdf",
+  "sha256_pdf": "b030ce4bebbb38ef52b1a36cea35b83f177e9c24faca907f4fbf66e6cf2d55a3",
+  "publicada": null
+ },
+ {
+  "circular": "Circular 13 de 2022",
+  "tabla": "articulo_3",
+  "declarado": {
+   "filas": 949
+  },
+  "fuente_declaracion": "La tabla numera sus filas del 1 al 949 (columna «No.»).",
+  "filas_extraidas": 922,
+  "consecutivos_sin_leer": 28,
+  "consecutivos_repetidos": 1,
+  "filas_incompletas": 37,
+  "cuadra": false,
+  "motivo": "No cuadra: faltan 28 consecutivos, 1 repetidos y 37 filas sin CUM o precio legible.",
+  "archivo": "circular_13_2022.pdf",
+  "sha256_pdf": "930816353c79eb968cca48ce7565a989dce5ae27342afc1affa076402de315b7",
+  "publicada": null
+ },
+ {
+  "circular": "Circular 13 de 2022",
+  "tabla": "articulo_4",
+  "declarado": {
+   "filas": 2455
+  },
+  "fuente_declaracion": "La tabla numera sus filas del 1 al 2455 (columna «No.»).",
+  "filas_extraidas": 2455,
+  "consecutivos_sin_leer": 7,
+  "consecutivos_repetidos": 7,
+  "filas_incompletas": 37,
+  "cuadra": false,
+  "motivo": "No cuadra: faltan 7 consecutivos, 7 repetidos y 37 filas sin CUM o precio legible.",
+  "archivo": "circular_13_2022.pdf",
+  "sha256_pdf": "930816353c79eb968cca48ce7565a989dce5ae27342afc1affa076402de315b7",
+  "publicada": null
+ },
+ {
+  "circular": "Circular 13 de 2022",
+  "tabla": "mvnd",
+  "declarado": {
+   "filas": 999
+  },
+  "fuente_declaracion": "La tabla numera sus filas del 1 al 999 (columna «No.»).",
+  "filas_extraidas": 633,
+  "consecutivos_sin_leer": 464,
+  "consecutivos_repetidos": 98,
+  "filas_incompletas": 188,
+  "cuadra": false,
+  "motivo": "No cuadra: faltan 464 consecutivos, 98 repetidos y 188 filas sin CUM o precio legible.",
+  "archivo": "circular_13_2022.pdf",
+  "sha256_pdf": "930816353c79eb968cca48ce7565a989dce5ae27342afc1affa076402de315b7",
+  "publicada": null
+ }
+]

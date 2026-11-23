@@ -31,6 +31,10 @@ Cada lunes, un proceso automático baja las fuentes oficiales que usa el [Radar 
 
 En los conteos (resúmenes por tipo), toda cifra entre 1 y 4 se publica como «< 5».
 
+## Tablas de las circulares: solo las que cuadran
+
+Las circulares de precios vienen en PDF. `scripts/circulares.py` extrae sus tablas y **acepta una tabla solo si su número de filas cuadra con lo que declara el propio documento** (por ejemplo, «33 mercados relevantes y 4 submercados, listados en el Artículo 1» de la Circular 22 de 2026, o la numeración del 1 al último de cada tabla de la Circular 13 de 2022). Cada tabla guarda su prueba en [`circulares/pruebas_de_cuadre.json`](circulares/pruebas_de_cuadre.json): lo declarado, lo extraído, la frase del documento de donde sale la declaración y la huella del PDF. Lo que no cuadra, o lo que el documento no declara, no se publica y queda en [`circulares/pendientes.csv`](circulares/pendientes.csv) con el motivo.
+
 ## Qué no está aquí
 
 Solo datos oficiales que el Estado ya publica sin restricción. No hay microdatos, ni cálculos propios del Radar, ni nada de los servicios con clave del Radar o de sus insumos.
@@ -39,7 +43,7 @@ Solo datos oficiales que el Estado ya publica sin restricción. No hay microdato
 
 ```
 pip install -r requirements.txt
-python scripts/actualizar.py      # captura + registro de cambios
+python scripts/actualizar.py      # captura + registro de cambios + tablas de circulares
 python -m pytest -q               # pruebas
 ```
 
