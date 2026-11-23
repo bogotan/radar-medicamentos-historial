@@ -1,0 +1,27 @@
+{
+ "actualizado_portal": "2022-06-17T16:02:38+00:00",
+ "columnas_portal": [
+  "FechaCorte",
+  "RolActorDesc",
+  "TipoReportePrecioDesc",
+  "TransaccionSISMEDDesc",
+  "CodigoIUM",
+  "NombreIUM",
+  "ExpedienteCum",
+  "Consecutivo",
+  "DescripcionComercial",
+  "FormaFarmaceutica",
+  "ATC",
+  "Descripcion_Atc",
+  "Via_Administracion",
+  "TipoEntidadDesc",
+  "UnidadFacturaDesc",
+  "ValorMinimo",
+  "ValorMaximo",
+  "ValorPromedio",
+  "Unidades",
+  "ValorTotal"
+ ],
+ "dataset": "3he6-m866",
+ "nombre_portal": "Consulta pública de Precios de Medicamentos"
+}

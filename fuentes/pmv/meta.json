@@ -1,5 +1,5 @@
 {
- "actualizado_portal": "2026-08-29T03:58:20+00:00",
+ "actualizado_portal": "2026-11-17T21:20:49+00:00",
  "columnas_portal": [
   "No",
   "ID MR",
@@ -16,7 +16,7 @@
   "Fecha de inicio vigencia precio máximo de venta"
  ],
  "dataset": "nauz-qkjw",
- "filas": 38998,
+ "filas": 39458,
  "nombre_portal": "Precio máximo de venta de los medicamentos por presentación comercial",
- "sha256_normalizado": "ded820622850a0086f3fd447ef66a458ca2726a55f79e208a04dbd25519e0413"
+ "sha256_normalizado": "1afe3f308a9dcab4cde59dc50737b3f93ddd7c330b86d7120a85b2676c4d5ef5"
 }

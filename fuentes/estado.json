@@ -1,22 +1,28 @@
 {
- "captura_anterior": null,
+ "captura_anterior": "2026-10-08T15:43:47+00:00",
  "fuentes": {
   "circulares": {
-   "consultado": "2026-10-08T15:43:47+00:00",
-   "detalle": "42 circulares",
+   "consultado": "2026-11-23T14:55:39+00:00",
+   "detalle": "41 circulares, 4 PDF",
+   "estado": "ok"
+  },
+  "consulta_publica": {
+   "consultado": "2026-11-23T14:55:39+00:00",
+   "detalle": "metadatos",
    "estado": "ok"
   },
   "pmv": {
-   "consultado": "2026-10-08T15:43:47+00:00",
-   "detalle": "38998 filas",
+   "consultado": "2026-11-23T14:55:39+00:00",
+   "detalle": "39458 filas",
    "estado": "ok"
   },
   "sismed": {
-   "consultado": "2026-10-08T15:43:47+00:00",
-   "detalle": "177 archivos",
-   "estado": "ok"
+   "consultado": "2026-11-23T14:55:39+00:00",
+   "detalle": "https://web.sispro.gov.co/WebPublico/Consultas/ConsultarCNPMCadenaComercializacionCircu2yP: <urlopen error [Errno 104] Connection reset by peer>",
+   "estado": "no disponible",
+   "ultima_ok": "2026-10-08T15:43:47+00:00"
   }
  },
  "nota": "Línea base: copias que la cadena del Radar descargó el 2026-10-08 (data/raw). Sin documentos PDF ni consulta pública.",
- "ultima_captura": "2026-10-08T15:43:47+00:00"
+ "ultima_captura": "2026-11-23T14:55:39+00:00"
 }
