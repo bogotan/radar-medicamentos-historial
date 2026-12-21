@@ -1,6 +1,6 @@
 # Qué cambió esta semana
 
-Última captura: **2026-12-18**. Último cambio registrado: **2026-12-18** (frente a la captura del 2026-11-23).
+Última captura: **2026-12-21**. Último cambio registrado: **2026-12-18** (frente a la captura del 2026-11-23).
 
 Fuentes oficiales y públicas; valores tal como los publica cada entidad. En los conteos, toda cifra entre 1 y 4 se muestra como «< 5».
 
